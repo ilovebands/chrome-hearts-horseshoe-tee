@@ -1,13 +1,12 @@
 # Chrome Hearts Horse Shoe Tee Shirt
 
-Custom clothing mod for GTA VI — standalone `.asi` plugin, no Vice Clothes app needed.
+Custom clothing mod for GTA VI — standalone `.asi` plugin.
 
 ## Requirements
 
 - **VISE** `0.9.10` or newer
 - **Launcher:** Vodka, Bogdy, or LarpMoreBetter
 - **Game build:** `1.0.2.1`
-- **Vice Clothes:** Not required
 
 ## Installation
 
@@ -46,8 +45,3 @@ Delete `Clothes - Chrome Hearts Horse Shoe Tee Shirt.asi` from the plugins folde
 | Nothing loads at all | Confirm VISE itself is installed correctly and that it's loading other plugins. |
 | Still missing after an update | Game updates can reset or wipe the plugins folder — re-add the file. |
 
-## How this mod was made
-
-This plugin was created using **Vice Clothes**, a clothing mod tool for GTA VI. Vice Clothes takes custom texture artwork and compiles it into a standalone `.asi` plugin that registers the clothing item with the game's wardrobe system via VISE natives.
-
-The `source/` folder contains the texture files used to create this mod. The `.asi` file is the compiled output from Vice Clothes — there is no hand-written source code, as the tool generates the plugin automatically from the design files.

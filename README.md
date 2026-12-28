@@ -45,3 +45,9 @@ Delete `Clothes - Chrome Hearts Horse Shoe Tee Shirt.asi` from the plugins folde
 | Nothing loads at all | Confirm VISE itself is installed correctly and that it's loading other plugins. |
 | Still missing after an update | Game updates can reset or wipe the plugins folder — re-add the file. |
 
+## Credits
+
+Design is a fan recreation of the Chrome Hearts Horseshoe Logo T-Shirt — not affiliated with or endorsed by Chrome Hearts.
+
+Built with [Vice Clothes](https://github.com/neokrypt47/vice-clothes/).
+
